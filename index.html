@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Textbox Text Wait Test</title>
+</head>
+<body>
+
+<h3>Textbox will appear after 3 seconds</h3>
+
+<input type="text" id="txtBox" value="" style="display:none;" />
+
+<script>
+  var testData = "Hello123"; // replace with ${test-data}
+
+  setTimeout(function() {
+    var textbox = document.getElementById("txtBox");
+    textbox.style.display = "block";   // show textbox
+    textbox.value = testData;          // set text/value
+  }, 3000);
+</script>
+
+</body>
+</html>
